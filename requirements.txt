@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+livekit-api
+python-dotenv
+pydantic
